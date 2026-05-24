@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\Siddhi\\Desktop\\New folder (2)\\SweatSync\\lib\\flatlaf-3.7.1.jar",
+        "c:\\Users\\Siddhi\\Desktop\\New folder (2)\\SweatSync\\lib\\mysql-connector-j-9.7.0.jar",
+        "c:\\Users\\Siddhi\\Desktop\\New folder (2)\\SweatSync\\lib\\flatlaf-intellij-themes-3.7.1.jar"
+    ]
+}
